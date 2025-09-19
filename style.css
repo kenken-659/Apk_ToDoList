@@ -1,0 +1,103 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f4f4f4;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  width: 350px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.input-row{
+    display:flex;
+    gap:8px;
+    align-items:center;
+    justify-content:space-between;
+    margin:8px 0
+}
+
+.input-row input[type="text"]{
+    flex:1;min-width:0;
+    padding:8px
+}
+
+.input-row input[type="date"]{
+    width:150px;
+    padding:8px
+}
+
+.input-row .add-btn{
+    padding: 8px 12px;
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+  transition: background-color 0.18s ease, transform 0.12s ease;
+}
+
+button {
+    padding: 8px 12px;
+    margin: 5px;
+    cursor: pointer;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 4px
+}
+
+.filters button {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #0056b3; 
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 10px;
+}
+
+li {
+  background: #eee;
+  margin: 5px 0;
+  padding: 8px;
+  border-radius: 4px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+li.completed {
+  text-decoration: line-through;
+  color: gray;
+}
+
+footer {
+  margin-top: 15px;
+  font-size: 12px;
+  color: #888;
+}
+
+/* action buttons in each todo item */
+.item-actions{display:flex;gap:6px}
+.action-btn{background:#f1f3f5;color:#111;border:none;padding:6px 8px;border-radius:6px;cursor:pointer;font-size:13px}
+.action-btn.edit-btn{background:#fff7e6}
+.action-btn.del-btn{background:#ffe6e6;color:#a00}
+.action-btn:hover{filter:brightness(0.95)}

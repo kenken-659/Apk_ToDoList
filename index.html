@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>To-Do List dengan Filter</title>
+  <link rel="stylesheet" href="../CSS/style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Simple To-Do List</h1>
+    <div class="input-row">
+      <input type="text" id="todo-text" placeholder="Tugas...">
+      <input type="date" id="todo-date">
+      <button class="add-btn" onclick="addTodo()">Tambah</button>
+    </div>
+
+    <div class="filters">
+      <button onclick="filterTodos('all')">Semua</button>
+      <button onclick="filterTodos('active')">Aktif</button>
+      <button onclick="filterTodos('completed')">Selesai</button>
+    </div>
+
+    <ul id="todo-list"></ul>
+
+    <footer>© by Ziyan</footer>
+  </div>
+  <script src="./script.js"></script>
+</body>
+</html>
